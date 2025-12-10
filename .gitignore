@@ -1,0 +1,13 @@
+venv
+db.sqlite3
+../__pycache__/..
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+media/
+*.log
+*.env
+*.pot
+*.mo
+*.log
